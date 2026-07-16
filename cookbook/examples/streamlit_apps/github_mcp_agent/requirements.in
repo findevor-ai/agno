@@ -1,5 +1,5 @@
 streamlit
-agno==2.0.0
+agno==2.6.6
 anthropic
 google-genai
 mcp
